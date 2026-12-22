@@ -1,0 +1,400 @@
+Order ID,Date,Product,Category,Store,Quantity,Unit Price,Total,Payment
+SO-1001,03-01-26,Coffee Beans,Drinks,Watford,1,£9.50,9.50,PayPal
+SO-1002,04 Jan 2026,tea towel,Kitchen,London,1,£7.50,£ 7.50,Card
+SO-1003,05/01/2026,Coffee Beans,Drinks,Watford,2,£9.50,19.00,Card
+SO-1004,06/01/2026,Loose Tea,Drinks, Watford ,1,6.00,6.00,Cash
+SO-1005,2026-01-06,Tea Towel,Kitchen,Watford,2,£7.50,15.00,Card
+SO-1006,07/01/2026,coffee beans,Drinks,Watford,1,£9.50,£ 9.50,PayPal
+SO-1007,2026-01-08,Notebook,Gifts,Watford,1,£8.00,8.00,Card
+SO-1008,09/01/2026,Tea Towel,Kitchen,Online,1,£7.50,7.50,PayPal
+SO-1009,10/01/2026,Coffee Beans,Drinks,online,1,9.50,9.50,Card
+SO-1010,10-01-26,Notebook,Gifts,Online,1,8.00,£8.00,Card
+SO-1011,10/01/2026,Scented Candle,Gifts,Online,2,£14.00,£28.00,Cash
+SO-1012,11/01/2026,ceramic mug,Kitchen,Watford,2,12.00,24.00,Card
+SO-1013,13 Jan 2026,Coffee Beans,Drinks,Online,2,9.50,£ 19.00,PayPal
+SO-1014,2026-01-13,Loose Tea,Drinks,Online,1,£6.00,6.00,Card
+,,,,,,,,
+SO-1015,15/01/2026,Ceramic Mug,Kitchen,LONDON,1,12.00,12.00,Card
+SO-1016,15 Jan 2026,Hot Chocolate,Drinks,London,4,5.50,£22.00,Card
+SO-1017,16/01/2026,Gift Card,Gifts,Online,3,3.00,£9.00,Cash
+SO-1018,17/01/2026,Scented Candle,Gifts,watford,1,14.00,£ 14.00,
+SO-1019,17/01/2026,Coffee Beans,Drinks, Watford ,1,£9.50,9.50,PayPal
+SO-1020,17 Jan 2026,Gift Card,Gifts,London,1,3.00,£3.00,Card
+SO-1021,18/01/2026,Tea Towel,Kitchen,Online,4,7.50,30.00,Card
+SO-1022,19 Jan 2026,Notebook,Gifts,London,2,8.00,£ 16.00,PayPal
+SO-1023,19 Jan 2026,Hot Chocolate,Drinks,ONLINE,1,£5.50,£5.50,Card
+SO-1024,20 Jan 2026,Ceramic Mug,Kitchen,Online,1,12.00,£12.00,Card
+SO-1025,2026-01-20,Coffee  Beans,Drinks,watford,1,9.50,9.50,Cash
+SO-1026,2026-01-20,Water Bottle,Kitchen,watford,1,15.00,£15.00,PayPal
+SO-1027,21/01/2026,Hot Chocolate,Drinks,watford,1,5.50,5.50,PayPal
+SO-1028,23/01/2026,Coffee Beans,Drinks,London,1,9.50,£9.50,Cash
+SO-1029,24/01/2026,Ceramic Mug,Kitchen,ONLINE,1,12.00,£12.00,n/a
+SO-1030,24/01/2026,Coffee Beans,Drinks,Watford,1,9.50,£ 9.50,Cash
+SO-1031,27-01-26,Hot Chocolate,Drinks,Online,1,5.50,£5.50,Cash
+SO-1032,2026-01-28,Gift  Card,Gifts,Watford,2,3.00,£6.00,Card
+SO-1033,28 Jan 2026,Gift  Card,Gifts,Watford,2,3.00,6.00,PayPal
+SO-1034,2026-01-30,Loose Tea,Drinks,Online,2,6.00,12.00,n/a
+SO-1035,01/02/2026,Notebook,Gifts,Watford,1,8.00,£8.00,PayPal
+SO-1036,2026-02-02,Water Bottle,Kitchen,Online,3,15.00,£45.00,PayPal
+SO-1037,04/02/2026,gift card,Gifts, London ,1,£3.00,£3.00,Card
+SO-1038,04 Feb 2026,Ceramic Mug,Kitchen,Online,1,12.00,£ 12.00,Cash
+SO-1039,05/02/2026,Scented Candle,Gifts,Online,1,14.00,£14.00,Card
+SO-1040,2026-02-05,Scented Candle,Gifts,Watford,1,14.00,14.00,Card
+SO-1041,05/02/2026,Tea Towel,Kitchen,Online,1,£7.50,7.50,PayPal
+SO-1042,06/02/2026,Tea Towel,Kitchen, Watford ,1,7.50,7.50,
+SO-1043,07/02/2026,Ceramic Mug,Kitchen,Online,3,£12.00,36.00,Card
+SO-1044,07 Feb 2026,Coffee Beans,Drinks,London,1,£9.50,9.50,n/a
+SO-1045,07/02/2026,Loose Tea,Drinks,Watford,1,6.00,£6.00,Cash
+SO-1046,09-02-26,Ceramic Mug,Kitchen,Online,3,£12.00,36.00,Card
+SO-1047,2026-02-09,Tea Towel,Kitchen, Watford ,1,7.50,£7.50,PayPal
+SO-1048,10/02/2026,Gift Card,Gifts,Watford,1,3.00,£3.00,Card
+SO-1049,10/02/2026,Tea Towel,Kitchen,LONDON,1,7.50,7.50,PayPal
+SO-1050,12-02-26,loose tea,Drinks,London,2,6.00,£12.00,Card
+SO-1051,13/02/2026,Ceramic Mug,Kitchen,London,2,£12.00,£24.00,Card
+SO-1052,13/02/2026,scented candle,Gifts, London ,1,£14.00,14.00,PayPal
+SO-1053,13 Feb 2026,Ceramic  Mug,Kitchen, London ,1,£12.00,12.00,Cash
+SO-1054,16/02/2026,Ceramic  Mug,Kitchen,LONDON,1,£12.00,£12.00,Card
+SO-1055,17/02/2026,Loose Tea,Drinks,Online,1,6.00,6.00,
+SO-1055,17/02/2026,Loose Tea,Drinks,Online,1,6.00,6.00,
+SO-1056,18/02/2026,Notebook,Gifts,Online,1,8.00,8.00,PayPal
+SO-1057,18/02/2026,Gift Card,Gifts,Online,1,3.00,3.00,Card
+SO-1058,19/02/2026,Ceramic  Mug,Kitchen,Watford,1,12.00,12.00,Cash
+SO-1059,20/02/2026,Hot Chocolate,Drinks,ONLINE,1,5.50,£5.50,PayPal
+SO-1060,21/02/2026,Ceramic Mug,Kitchen,Online,1,12.00,£12.00,Card
+SO-1061,2026-02-21,Notebook,Gifts,London,1,8.00,£8.00,Card
+SO-1062,2026-02-23,Gift Card,Gifts,Online,3,3.00,£9.00,Cash
+SO-1063,23/02/2026,hot chocolate,Drinks,London,1,5.50,5.50,PayPal
+SO-1064,25/02/2026,Ceramic Mug,Kitchen,Online,1,£12.00,£ 12.00,Card
+SO-1065,25/02/2026,Gift Card,Gifts,Online,1,3.00,£ 3.00,Card
+SO-1066,27/02/2026,Ceramic Mug,Kitchen,online,4,12.00,48.00,Card
+SO-1067,27/02/2026,Tea Towel,Kitchen,Watford,1,7.50,£7.50,Card
+SO-1067,27/02/2026,Tea Towel,Kitchen,Watford,1,7.50,£7.50,Card
+SO-1068,2026-02-27,Loose Tea,Drinks,online,1,6.00,£6.00,Cash
+SO-1069,28/02/2026,Ceramic  Mug,Kitchen,london,2,12.00,£24.00,n/a
+SO-1070,03/03/2026,Ceramic Mug,Kitchen,London,1,12.00,£ 12.00,PayPal
+SO-1071,03/03/2026,Water Bottle,Kitchen,Online,2,£15.00,30.00,Cash
+SO-1072,2026-03-03,Scented Candle,Gifts, London ,4,14.00,56.00,Card
+SO-1073,04/03/2026,Coffee Beans,Drinks, Watford ,1,9.50,9.50,Cash
+SO-1074,06/03/2026,Ceramic Mug,Kitchen,online,4,£12.00,£48.00,Cash
+SO-1075,09/03/2026,Notebook,Gifts,Watford,1,8.00,8.00,Cash
+SO-1076,12/03/2026,Loose Tea,Drinks,Watford,2,6.00,£12.00,Card
+SO-1077,12/03/2026,Coffee Beans,Drinks,London,2,9.50,19.00,
+SO-1078,13 Mar 2026,Tea Towel,Kitchen,Online,1,7.50,7.50,PayPal
+SO-1079,14 Mar 2026,ceramic mug,Kitchen,Online,1,12.00,£12.00,Card
+SO-1080,14 Mar 2026,Coffee Beans,Drinks,Online,3,9.50,28.50,
+SO-1081,15/03/2026,coffee beans,Drinks,London,1,9.50,9.50,Card
+SO-1082,2026-03-15,Gift  Card,Gifts,online,2,£3.00,£6.00,Card
+SO-1083,17-03-26,Hot Chocolate,Drinks,Watford,1,£5.50,5.50,Card
+SO-1084,2026-03-17,water bottle,Kitchen,London,2,15.00,£30.00,Card
+SO-1085,17-03-26,Ceramic Mug,Kitchen,Online,1,£12.00,12.00,Card
+SO-1086,19 Mar 2026,Coffee Beans,Drinks,Online,1,9.50,£9.50,Card
+SO-1087,20/03/2026,Ceramic Mug,Kitchen, Watford ,3,£12.00,£36.00,Cash
+SO-1088,2026-03-20,scented candle,Gifts, Online ,2,14.00,28.00,Card
+SO-1089,2026-03-21,Water Bottle,Kitchen,Online,2,15.00,£30.00,Card
+SO-1090,23/03/2026,Scented  Candle,Gifts,London,2,14.00,28.00,Cash
+SO-1091,23/03/2026,Ceramic Mug,Kitchen,watford,1,12.00,12.00,Card
+SO-1092,25 Mar 2026,Coffee Beans,Drinks,ONLINE,1,9.50,£ 9.50,Cash
+SO-1093,26/03/2026,notebook,Gifts,Watford,1,8.00,£8.00,Cash
+SO-1094,26 Mar 2026,Notebook,Gifts, Online ,1,£8.00,8.00,Cash
+SO-1095,2026-03-26,Gift  Card,Gifts,Watford,2,3.00,6.00,PayPal
+SO-1096,2026-03-29,Scented Candle,Gifts,London,1,14.00,14.00,
+SO-1097,2026-03-31,coffee beans,Drinks, Online ,4,9.50,38.00,Cash
+SO-1098,2026-03-31,Loose Tea,Drinks,LONDON,1,£6.00,6.00,Card
+SO-1099,01/04/2026,Loose Tea,Drinks,watford,1,£6.00,6.00,Cash
+SO-1099,01/04/2026,Loose Tea,Drinks,watford,1,£6.00,6.00,Cash
+SO-1100,04/04/2026,Gift Card,Gifts,London,2,3.00,6.00,Card
+SO-1101,2026-04-05,Notebook,Gifts,London,4,8.00,£32.00,Card
+SO-1102,05/04/2026,coffee beans,Drinks,London,2,9.50,19.00,Card
+SO-1103,06 Apr 2026,coffee beans,Drinks,Watford,4,9.50,£38.00,PayPal
+SO-1104,07 Apr 2026,Loose Tea,Drinks, Online ,2,£6.00,£ 12.00,PayPal
+SO-1104,07 Apr 2026,Loose Tea,Drinks, Online ,2,£6.00,£ 12.00,PayPal
+SO-1105,08/04/2026,Tea Towel,Kitchen,Watford,1,7.50,7.50,Card
+SO-1106,09/04/2026,Gift Card,Gifts,London,2,3.00,6.00,Cash
+SO-1107,14/04/2026,Tea Towel,Kitchen,Online,3,7.50,£22.50,PayPal
+SO-1108,2026-04-15,Loose Tea,Drinks,Online,1,£6.00,£6.00,PayPal
+SO-1109,2026-04-15,Loose Tea,Drinks,Watford,4,6.00,£24.00,Card
+SO-1110,16/04/2026,Hot Chocolate,Drinks,London,2,5.50,£11.00,Cash
+SO-1111,16-04-26,Gift Card,Gifts,Watford,3,3.00,9.00,
+SO-1112,2026-04-17,Gift Card,Gifts,London,4,£3.00,12.00,Card
+SO-1113,2026-04-17,hot chocolate,Drinks,ONLINE,4,5.50,£22.00,PayPal
+SO-1114,20/04/2026,Scented Candle,Gifts,Online,4,£14.00,56.00,PayPal
+SO-1115,21-04-26,Coffee Beans,Drinks,london,1,£9.50,9.50,Card
+SO-1116,2026-04-21,Water Bottle,Kitchen,Watford,1,15.00,£ 15.00,Cash
+SO-1117,22/04/2026,scented candle,Gifts,London,1,14.00,14.00,Card
+SO-1118,23/04/2026,Water Bottle,Kitchen,London,1,15.00,15.00,PayPal
+SO-1119,24/04/2026,gift card,Gifts,London,1,3.00,3.00,
+SO-1120,25/04/2026,Water Bottle,Kitchen, Watford ,1,15.00,£ 15.00,PayPal
+SO-1121,26/04/2026,ceramic mug,Kitchen,London,1,12.00,12.00,Cash
+SO-1122,27-04-26,Hot Chocolate,Drinks,London,1,5.50,£5.50,Card
+SO-1123,28/04/2026,Loose Tea,Drinks,WATFORD,3,6.00,18.00,Card
+SO-1123,28/04/2026,Loose Tea,Drinks,WATFORD,3,6.00,18.00,Card
+SO-1124,2026-04-28,Loose Tea,Drinks,WATFORD,3,6.00,£ 18.00,PayPal
+,,,,,,,,
+SO-1125,28/04/2026,Water Bottle,Kitchen,London,3,15.00,45.00,Card
+SO-1126,2026-04-30,Notebook,Gifts,Watford,1,8.00,8.00,Card
+SO-1127,01/05/2026,Scented Candle,Gifts,Watford,1,14.00,14.00,Card
+SO-1128,2026-05-02,Coffee Beans,Drinks,ONLINE,4,£9.50,£ 38.00,Card
+SO-1129,03-05-26,Gift Card,Gifts, London ,4,3.00,12.00,Card
+SO-1130,2026-05-03,Coffee  Beans,Drinks,London,1,9.50,9.50,Card
+SO-1131,04/05/2026,hot chocolate,Drinks, London ,2,£5.50,£ 11.00,PayPal
+SO-1132,2026-05-04,Coffee Beans,Drinks,Watford,2,£9.50,£ 19.00,PayPal
+SO-1133,05 May 2026,Gift Card,Gifts, London ,1,3.00,3.00,PayPal
+SO-1134,07/05/2026,Loose Tea,Drinks,Online,2,£6.00,£ 12.00,Cash
+SO-1135,07/05/2026,Hot Chocolate,Drinks,Online,1,5.50,5.50,Card
+SO-1136,07 May 2026,Loose Tea,Drinks,london,2,6.00,12.00,Cash
+SO-1137,2026-05-08,Water  Bottle,Kitchen,ONLINE,2,£15.00,£30.00,Card
+SO-1138,2026-05-08,Coffee Beans,Drinks,London,1,9.50,9.50,PayPal
+SO-1139,09/05/2026,Loose Tea,Drinks,London,1,6.00,£6.00,PayPal
+SO-1140,10/05/2026,Scented Candle,Gifts,Online,3,14.00,42.00,Card
+SO-1141,10 May 2026,Hot Chocolate,Drinks,London,1,5.50,£ 5.50,Card
+SO-1142,11 May 2026,Coffee Beans,Drinks,Online,1,9.50,£9.50,PayPal
+SO-1143,12/05/2026,notebook,Gifts,online,3,8.00,24.00,Cash
+SO-1144,13-05-26,Ceramic Mug,Kitchen,Online,4,£12.00,48.00,Card
+SO-1145,14/05/2026,Water Bottle,Kitchen,Online,2,15.00,£30.00,Card
+SO-1146,15 May 2026,Loose  Tea,Drinks,London,1,6.00,6.00,Cash
+SO-1147,16/05/2026,Loose Tea,Drinks,Online,1,6.00,6.00,Card
+SO-1148,17/05/2026,Notebook,Gifts,Watford,1,8.00,8.00,Card
+SO-1149,18/05/2026,Coffee Beans,Drinks,Online,1,£9.50,9.50,PayPal
+SO-1150,18/05/2026,Notebook,Gifts,London,1,8.00,£8.00,Card
+SO-1151,18/05/2026,Coffee Beans,Drinks,Online,2,9.50,19.00,Card
+SO-1152,19/05/2026,Gift Card,Gifts, London ,1,3.00,3.00,Card
+SO-1153,20/05/2026,Water Bottle,Kitchen,London,1,15.00,£ 15.00,Card
+SO-1154,21-05-26,Coffee Beans,Drinks,Online,2,9.50,19.00,Card
+SO-1155,21/05/2026,Gift Card,Gifts,London,1,£3.00,3.00,Cash
+SO-1156,2026-05-21,coffee beans,Drinks, London ,1,£9.50,£9.50,PayPal
+SO-1157,23 May 2026,Water Bottle,Kitchen,Watford,1,15.00,15.00,Cash
+SO-1158,2026-05-24,Loose Tea,Drinks,LONDON,4,6.00,£24.00,Cash
+SO-1159,26/05/2026,Water Bottle,Kitchen, London ,1,£15.00,15.00,Card
+SO-1160,26 May 2026,Ceramic Mug,Kitchen,Watford,1,12.00,12.00,Card
+SO-1161,27/05/2026,Ceramic Mug,Kitchen,Watford,1,12.00,12.00,Card
+SO-1162,2026-05-27,Water Bottle,Kitchen,Watford,4,15.00,£60.00,Cash
+SO-1163,31 May 2026,Gift Card,Gifts,London,2,3.00,£6.00,Card
+SO-1164,31 May 2026,Notebook,Gifts,Watford,1,8.00,8.00,PayPal
+SO-1165,01/06/2026,Scented Candle,Gifts, Online ,3,£14.00,42.00,Card
+SO-1166,01/06/2026,Water Bottle,Kitchen,Watford,2,15.00,30.00,PayPal
+SO-1167,02/06/2026,Hot Chocolate,Drinks,London,1,5.50,5.50,Card
+SO-1168,03/06/2026,Gift Card,Gifts,Online,1,3.00,£ 3.00,Card
+SO-1169,03/06/2026,Scented Candle,Gifts, London ,1,14.00,14.00,PayPal
+SO-1170,03 Jun 2026,Tea Towel,Kitchen,London,2,£7.50,£ 15.00,PayPal
+SO-1170,03 Jun 2026,Tea Towel,Kitchen,London,2,£7.50,£ 15.00,PayPal
+SO-1171,04/06/2026,Hot Chocolate,Drinks,London,1,5.50,5.50,
+SO-1172,05/06/2026,Ceramic Mug,Kitchen,ONLINE,1,12.00,12.00,PayPal
+SO-1173,05/06/2026,gift card,Gifts,London,2,£3.00,£6.00,Card
+SO-1174,2026-06-06,Coffee Beans,Drinks,LONDON,1,9.50,9.50,Card
+SO-1175,08 Jun 2026,Scented Candle,Gifts,Online,1,14.00,£14.00,PayPal
+SO-1176,09/06/2026,Coffee Beans,Drinks,Online,1,9.50,9.50,Card
+SO-1177,2026-06-09,Coffee Beans,Drinks,London,4,£9.50,£38.00,Card
+SO-1178,10/06/2026,Loose Tea,Drinks,Online,3,6.00,£18.00,Cash
+SO-1179,2026-06-10,Coffee Beans,Drinks,London,3,9.50,28.50,PayPal
+SO-1180,2026-06-11,Notebook,Gifts,London,1,£8.00,8.00,Card
+SO-1181,2026-06-14,Gift Card,Gifts,Online,1,3.00,3.00,Card
+SO-1182,14/06/2026,Scented Candle,Gifts,Online,1,14.00,£14.00,PayPal
+SO-1183,15/06/2026,Gift Card,Gifts,Online,1,3.00,3.00,PayPal
+SO-1184,16-06-26,Hot Chocolate,Drinks,Watford,1,5.50,5.50,Cash
+SO-1185,17/06/2026,Coffee Beans,Drinks,Watford,2,9.50,£19.00,Cash
+SO-1186,18/06/2026,Gift Card,Gifts,Online,4,£3.00,12.00,Card
+SO-1187,18/06/2026,Scented Candle,Gifts,London,1,14.00,14.00,PayPal
+SO-1188,18/06/2026,Ceramic Mug,Kitchen,watford,1,12.00,£12.00,PayPal
+SO-1189,19/06/2026,Coffee Beans,Drinks,London,1,9.50,9.50,Card
+SO-1190,19/06/2026,Tea Towel,Kitchen,London,1,7.50,£7.50,Cash
+SO-1191,20 Jun 2026,Water Bottle,Kitchen,Watford,1,15.00,15.00,Card
+SO-1192,21 Jun 2026,Coffee Beans,Drinks,Online,1,£9.50,9.50,Cash
+SO-1193,22/06/2026,Coffee Beans,Drinks,London,2,£9.50,19.00,Cash
+SO-1194,23/06/2026,Water Bottle,Kitchen, London ,1,15.00,15.00,
+SO-1195,2026-06-25,Loose Tea,Drinks,Online,1,£6.00,6.00,Card
+SO-1196,26 Jun 2026,Coffee Beans,Drinks,London,1,£9.50,£9.50,PayPal
+SO-1197,26 Jun 2026,Gift Card,Gifts, London ,1,3.00,£3.00,Cash
+SO-1198,27/06/2026,Scented Candle,Gifts,London,1,14.00,14.00,PayPal
+SO-1199,27 Jun 2026,Gift Card,Gifts,london,2,£3.00,6.00,PayPal
+SO-1200,27 Jun 2026,Coffee Beans,Drinks,London,4,9.50,38.00,Card
+SO-1201,28/06/2026,Notebook,Gifts,London,4,8.00,£32.00,Card
+SO-1202,28/06/2026,Loose Tea,Drinks,London,2,£6.00,£12.00,Cash
+SO-1202,28/06/2026,Loose Tea,Drinks,London,2,£6.00,£12.00,Cash
+SO-1203,29-06-26,Gift Card,Gifts,London,1,3.00,3.00,Card
+SO-1204,29/06/2026,Loose Tea,Drinks,Online,1,£6.00,6.00,Card
+SO-1205,29 Jun 2026,Scented Candle,Gifts,Online,1,14.00,14.00,Cash
+SO-1206,2026-06-30,Gift Card,Gifts,ONLINE,4,£3.00,£12.00,PayPal
+SO-1207,2026-07-01,Coffee Beans,Drinks,Online,1,9.50,9.50,Card
+SO-1208,02/07/2026,Loose Tea,Drinks,Watford,2,6.00,£ 12.00,Card
+SO-1209,2026-07-04,Hot Chocolate,Drinks,Watford,1,5.50,5.50,Card
+SO-1210,04 Jul 2026,Coffee Beans,Drinks,watford,2,9.50,£19.00,Card
+SO-1211,2026-07-04,scented candle,Gifts, Online ,1,14.00,14.00,Cash
+SO-1212,2026-07-05,Tea Towel,Kitchen,ONLINE,2,£7.50,15.00,n/a
+SO-1213,2026-07-05,Coffee Beans,Drinks,WATFORD,1,9.50,£ 9.50,Card
+SO-1214,05/07/2026,Notebook,Gifts,Online,4,8.00,£32.00,Card
+SO-1215,06/07/2026,Loose Tea,Drinks,Watford,1,6.00,6.00,Card
+SO-1216,06/07/2026,Loose  Tea,Drinks,London,1,6.00,6.00,Cash
+SO-1217,07/07/2026,Scented Candle,Gifts,London,1,14.00,£14.00,PayPal
+SO-1218,08/07/2026,Coffee Beans,Drinks,London,1,9.50,9.50,Card
+SO-1219,08 Jul 2026,Hot Chocolate,Drinks, London ,2,5.50,11.00,Card
+SO-1220,2026-07-09,Tea  Towel,Kitchen,london,1,7.50,7.50,Card
+SO-1221,09/07/2026,Loose Tea,Drinks,Watford,2,6.00,£12.00,Cash
+SO-1222,10-07-26,Gift Card,Gifts,LONDON,1,3.00,£3.00,Cash
+SO-1223,12/07/2026,Coffee Beans,Drinks,Online,2,£9.50,19.00,Card
+SO-1224,15/07/2026,Gift Card,Gifts,London,2,£3.00,£ 6.00,PayPal
+SO-1225,2026-07-15,Notebook,Gifts,Online,3,8.00,24.00,PayPal
+SO-1226,17/07/2026,Gift Card,Gifts,London,1,3.00,3.00,Card
+SO-1227,19/07/2026,Scented Candle,Gifts, Watford ,2,£14.00,28.00,Cash
+SO-1228,20/07/2026,Ceramic Mug,Kitchen, London ,2,12.00,£ 24.00,PayPal
+SO-1229,20-07-26,Ceramic Mug,Kitchen,London,2,12.00,£24.00,Card
+SO-1230,21/07/2026,Scented  Candle,Gifts,London,1,14.00,£14.00,Card
+SO-1231,21/07/2026,Scented Candle,Gifts,online,4,£14.00,£56.00,Cash
+SO-1232,22/07/2026,Coffee Beans,Drinks,online,4,9.50,£38.00,Card
+SO-1233,23/07/2026,coffee beans,Drinks,Watford,1,9.50,£9.50,
+SO-1234,23/07/2026,Scented Candle,Gifts,Watford,1,14.00,£ 14.00,Card
+SO-1235,24-07-26,Ceramic Mug,Kitchen,Online,1,12.00,12.00,PayPal
+SO-1236,24/07/2026,Scented  Candle,Gifts,Online,1,14.00,£14.00,PayPal
+SO-1237,25/07/2026,Scented Candle,Gifts,watford,1,14.00,14.00,PayPal
+SO-1238,26 Jul 2026,Water Bottle,Kitchen,Online,3,15.00,45.00,Card
+SO-1239,27 Jul 2026,Ceramic Mug,Kitchen,online,1,12.00,12.00,Card
+SO-1240,2026-07-27,Gift Card,Gifts,London,1,3.00,3.00,
+SO-1241,28 Jul 2026,Ceramic Mug,Kitchen,London,2,12.00,£24.00,Card
+SO-1242,29-07-26,Coffee Beans,Drinks,Online,3,£9.50,£28.50,Card
+SO-1243,30/07/2026,Coffee Beans,Drinks,online,2,9.50,£19.00,Cash
+SO-1244,31/07/2026,Tea Towel,Kitchen,london,2,7.50,15.00,Cash
+SO-1245,01-08-26,Notebook,Gifts,Online,1,£8.00,£8.00,PayPal
+SO-1246,02/08/2026,Scented Candle,Gifts,Online,2,14.00,28.00,Cash
+SO-1247,02 Aug 2026,loose tea,Drinks,Watford,1,6.00,6.00,PayPal
+SO-1248,02/08/2026,Notebook,Gifts,Online,2,8.00,16.00,
+SO-1248,02/08/2026,Notebook,Gifts,Online,2,8.00,16.00,
+SO-1249,03/08/2026,Hot Chocolate,Drinks,Online,4,5.50,£22.00,PayPal
+SO-1250,2026-08-06,Coffee Beans,Drinks,ONLINE,2,9.50,19.00,Card
+SO-1251,06/08/2026,Hot Chocolate,Drinks,Online,2,£5.50,£11.00,PayPal
+SO-1252,07/08/2026,Tea  Towel,Kitchen,Online,1,7.50,7.50,Cash
+,,,,,,,,
+SO-1253,08/08/2026,Scented  Candle,Gifts,Online,2,£14.00,£28.00,Card
+SO-1254,09/08/2026,Gift Card,Gifts,Online,1,3.00,3.00,Cash
+SO-1255,09/08/2026,Ceramic Mug,Kitchen,Online,1,12.00,£12.00,Cash
+SO-1256,2026-08-10,Hot Chocolate,Drinks,London,1,£5.50,5.50,Cash
+SO-1257,12/08/2026,Coffee Beans,Drinks, Online ,1,9.50,9.50,Cash
+SO-1257,12/08/2026,Coffee Beans,Drinks, Online ,1,9.50,9.50,Cash
+SO-1258,12-08-26,Loose Tea,Drinks,Watford,1,6.00,£6.00,Card
+SO-1259,13/08/2026,Gift Card,Gifts,London,1,3.00,£3.00,Card
+SO-1260,14-08-26,Notebook,Gifts,online,1,£8.00,8.00,Cash
+SO-1261,14/08/2026,Coffee Beans,Drinks,LONDON,2,9.50,£ 19.00,PayPal
+SO-1262,16 Aug 2026,Gift Card,Gifts,LONDON,1,3.00,3.00,PayPal
+SO-1263,18/08/2026,Tea Towel,Kitchen,WATFORD,3,£7.50,£22.50,Cash
+SO-1264,19/08/2026,scented candle,Gifts,London,3,14.00,£42.00,PayPal
+SO-1265,2026-08-22,Coffee Beans,Drinks,Online,1,£9.50,9.50,Cash
+SO-1266,22 Aug 2026,Gift Card,Gifts,London,1,3.00,3.00,Card
+SO-1267,23/08/2026,Water Bottle,Kitchen,online,1,£15.00,£15.00,Cash
+SO-1268,23/08/2026,hot chocolate,Drinks,London,2,5.50,£ 11.00,Card
+SO-1269,24/08/2026,Loose Tea,Drinks,London,1,£6.00,£6.00,n/a
+SO-1270,25/08/2026,Ceramic Mug,Kitchen,LONDON,1,£12.00,£12.00,Card
+SO-1271,26 Aug 2026,Hot Chocolate,Drinks,London,1,5.50,5.50,Card
+SO-1272,26/08/2026,Gift  Card,Gifts,ONLINE,1,£3.00,3.00,PayPal
+SO-1273,2026-08-29,water bottle,Kitchen, Online ,2,15.00,30.00,PayPal
+SO-1274,29 Aug 2026,Water Bottle,Kitchen,online,2,15.00,30.00,Card
+SO-1275,29/08/2026,Loose  Tea,Drinks,london,2,6.00,12.00,Card
+SO-1276,2026-08-31,Notebook,Gifts, London ,2,8.00,£16.00,Card
+SO-1277,31/08/2026,gift card,Gifts,London,2,3.00,£ 6.00,Cash
+SO-1278,02 Sep 2026,Tea Towel,Kitchen,London,4,7.50,30.00,Card
+SO-1279,03 Sep 2026,Ceramic Mug,Kitchen,london,2,£12.00,£24.00,Card
+SO-1280,03 Sep 2026,Coffee Beans,Drinks,Online,1,£9.50,£ 9.50,Card
+SO-1281,04/09/2026,Coffee  Beans,Drinks,Watford,2,£9.50,£ 19.00,Card
+SO-1282,2026-09-05,Coffee Beans,Drinks,Online,2,9.50,19.00,Card
+SO-1283,07-09-26,tea towel,Kitchen,ONLINE,1,7.50,7.50,Card
+SO-1284,2026-09-08,Scented Candle,Gifts,Online,1,14.00,£ 14.00,Cash
+SO-1285,08/09/2026,Water Bottle,Kitchen,London,2,15.00,30.00,Cash
+SO-1286,11 Sep 2026,Water Bottle,Kitchen,London,1,15.00,£15.00,Card
+SO-1287,2026-09-11,Notebook,Gifts,Online,3,8.00,24.00,Cash
+SO-1288,12/09/2026,Ceramic Mug,Kitchen,Watford,2,12.00,£24.00,
+SO-1289,13/09/2026,Water Bottle,Kitchen,London,1,15.00,15.00,PayPal
+SO-1290,13-09-26,Notebook,Gifts,London,2,8.00,16.00,Cash
+SO-1291,2026-09-14,Water Bottle,Kitchen,Online,2,15.00,30.00,Card
+SO-1292,14 Sep 2026,Gift Card,Gifts,London,2,3.00,£ 6.00,PayPal
+SO-1293,15/09/2026,Hot Chocolate,Drinks,ONLINE,1,£5.50,5.50,Card
+SO-1294,16 Sep 2026,Coffee Beans,Drinks,London,1,£9.50,£ 9.50,Card
+SO-1295,2026-09-18,Coffee Beans,Drinks,Online,4,9.50,38.00,PayPal
+SO-1296,18/09/2026,Hot Chocolate,Drinks,London,1,5.50,5.50,n/a
+SO-1297,18/09/2026,Coffee Beans,Drinks,Online,2,9.50,£19.00,Card
+SO-1298,20/09/2026,Notebook,Gifts,Watford,2,8.00,16.00,PayPal
+SO-1299,20/09/2026,Ceramic Mug,Kitchen,ONLINE,1,£12.00,12.00,Card
+SO-1300,21/09/2026,Gift Card,Gifts,london,3,£3.00,9.00,PayPal
+SO-1301,22/09/2026,Loose Tea,Drinks,Online,1,6.00,£6.00,Cash
+SO-1302,23-09-26,Hot Chocolate,Drinks,Watford,1,£5.50,£5.50,Card
+SO-1303,24 Sep 2026,Gift Card,Gifts,london,1,3.00,3.00,Card
+SO-1304,2026-09-25,Hot Chocolate,Drinks,Watford,1,5.50,£ 5.50,Card
+SO-1305,26/09/2026,Tea Towel,Kitchen, Watford ,2,7.50,£15.00,Cash
+SO-1306,2026-09-26,Ceramic Mug,Kitchen,ONLINE,4,12.00,48.00,Card
+SO-1307,30/09/2026,Ceramic Mug,Kitchen,ONLINE,4,12.00,48.00,Card
+SO-1308,2026-09-30,Gift Card,Gifts,Online,2,3.00,£6.00,Card
+SO-1309,01 Oct 2026,Water Bottle,Kitchen,Online,4,15.00,£60.00,PayPal
+SO-1310,02 Oct 2026,Hot Chocolate,Drinks,online,1,5.50,5.50,Card
+SO-1311,02 Oct 2026,Coffee Beans,Drinks,London,1,9.50,9.50,Card
+SO-1312,04 Oct 2026,Water Bottle,Kitchen,Watford,4,15.00,£60.00,Card
+SO-1313,04/10/2026,Loose Tea,Drinks,Watford,1,£6.00,£6.00,Cash
+SO-1314,05/10/2026,Water Bottle,Kitchen,London,1,15.00,15.00,PayPal
+SO-1315,06-10-26,Coffee Beans,Drinks,Watford,1,9.50,9.50,Card
+SO-1316,07/10/2026,Gift Card,Gifts,Online,1,£3.00,£3.00,Card
+SO-1317,07 Oct 2026,Notebook,Gifts, Online ,3,8.00,£24.00,Card
+SO-1318,07 Oct 2026,gift card,Gifts,Online,4,£3.00,12.00,PayPal
+SO-1319,08/10/2026,Ceramic Mug,Kitchen,Online,1,£12.00,12.00,PayPal
+SO-1320,2026-10-08,Coffee Beans,Drinks,London,1,9.50,9.50,Card
+SO-1321,09/10/2026,Gift Card,Gifts,Watford,1,£3.00,3.00,PayPal
+SO-1322,11/10/2026,Hot Chocolate,Drinks,London,1,5.50,5.50,Cash
+SO-1323,11-10-26,Ceramic Mug,Kitchen, Watford ,1,£12.00,12.00,Card
+SO-1324,12/10/2026,Notebook,Gifts,Online,2,8.00,16.00,Card
+SO-1325,12-10-26,Loose Tea,Drinks,LONDON,1,£6.00,£6.00,Cash
+SO-1326,13/10/2026,Coffee Beans,Drinks,ONLINE,1,£9.50,£9.50,Card
+SO-1327,13/10/2026,Gift Card,Gifts,Watford,4,3.00,£ 12.00,Card
+SO-1328,13/10/2026,Ceramic Mug,Kitchen,London,1,12.00,£12.00,PayPal
+SO-1329,14/10/2026,Tea Towel,Kitchen,london,1,7.50,7.50,PayPal
+SO-1330,2026-10-14,Loose Tea,Drinks,Watford,2,6.00,12.00,Card
+SO-1331,15 Oct 2026,Coffee  Beans,Drinks,Online,2,9.50,£19.00,PayPal
+SO-1332,17/10/2026,Water Bottle,Kitchen,London,1,15.00,15.00,Card
+SO-1333,17/10/2026,coffee beans,Drinks,London,2,£9.50,£19.00,Card
+SO-1334,18 Oct 2026,Loose Tea,Drinks,Online,2,£6.00,12.00,Card
+SO-1335,19-10-26,Ceramic Mug,Kitchen,LONDON,3,12.00,36.00,Card
+SO-1336,2026-10-19,Tea Towel,Kitchen,WATFORD,4,7.50,£30.00,Cash
+SO-1337,2026-10-19,Tea Towel,Kitchen,London,3,7.50,22.50,PayPal
+SO-1338,21/10/2026,Gift  Card,Gifts,Online,4,3.00,£ 12.00,PayPal
+SO-1339,22 Oct 2026,Loose Tea,Drinks,Online,1,6.00,6.00,PayPal
+SO-1340,22/10/2026,Ceramic Mug,Kitchen,London,1,12.00,12.00,Card
+SO-1341,2026-10-25,Notebook,Gifts,Online,1,8.00,£8.00,n/a
+SO-1342,26/10/2026,Water Bottle,Kitchen,WATFORD,1,15.00,15.00,PayPal
+SO-1343,26/10/2026,Coffee Beans,Drinks,Online,3,9.50,£28.50,Card
+SO-1344,27/10/2026,Tea Towel,Kitchen,Watford,2,7.50,15.00,Card
+SO-1345,2026-10-29,Coffee Beans,Drinks,Online,2,9.50,£19.00,n/a
+SO-1346,29/10/2026,Notebook,Gifts, Online ,1,£8.00,£8.00,PayPal
+SO-1347,2026-10-30,Coffee Beans,Drinks,Watford,4,9.50,£ 38.00,Cash
+SO-1348,30 Oct 2026,hot chocolate,Drinks, London ,1,5.50,5.50,PayPal
+SO-1349,31-10-26,Notebook,Gifts,London,1,£8.00,8.00,Card
+SO-1350,02 Nov 2026,Gift Card,Gifts,Watford,2,3.00,6.00,Card
+SO-1351,04-11-26,coffee beans,Drinks,Online,1,9.50,9.50,PayPal
+SO-1352,2026-11-05,Gift Card,Gifts,Watford,3,3.00,9.00,Cash
+SO-1353,05/11/2026,Notebook,Gifts,ONLINE,2,8.00,£16.00,Card
+SO-1354,06 Nov 2026,Ceramic Mug,Kitchen,Online,1,12.00,£12.00,Cash
+SO-1355,07/11/2026,Coffee Beans,Drinks,Online,1,9.50,£9.50,Cash
+SO-1356,2026-11-08,Notebook,Gifts,London,1,8.00,8.00,Cash
+SO-1357,09/11/2026,Loose Tea,Drinks,online,2,£6.00,12.00,Cash
+SO-1358,10 Nov 2026,Tea Towel,Kitchen,watford,2,£7.50,15.00,Cash
+SO-1359,10 Nov 2026,Ceramic Mug,Kitchen,ONLINE,2,£12.00,24.00,PayPal
+SO-1360,13/11/2026,Hot Chocolate,Drinks,Watford,4,5.50,22.00,Card
+SO-1361,13 Nov 2026,Hot  Chocolate,Drinks,London,1,£5.50,5.50,Card
+SO-1362,13/11/2026,Loose Tea,Drinks, Watford ,2,6.00,£12.00,Card
+SO-1363,14/11/2026,Water  Bottle,Kitchen,Online,1,15.00,£15.00,Cash
+SO-1364,16/11/2026,Scented Candle,Gifts,London,1,14.00,14.00,Cash
+SO-1365,16/11/2026,Coffee Beans,Drinks,Online,1,9.50,9.50,Cash
+SO-1366,2026-11-16,Gift Card,Gifts,online,1,3.00,3.00,PayPal
+SO-1366,2026-11-16,Gift Card,Gifts,online,1,3.00,3.00,PayPal
+SO-1367,17/11/2026,Water Bottle,Kitchen,london,2,15.00,£30.00,Card
+SO-1368,17/11/2026,Coffee Beans,Drinks,Online,2,£9.50,19.00,PayPal
+SO-1369,2026-11-18,Coffee Beans,Drinks,London,3,9.50,28.50,
+SO-1370,18 Nov 2026,Hot Chocolate,Drinks,London,1,5.50,5.50,Cash
+SO-1371,2026-11-18,Loose Tea,Drinks,London,1,6.00,6.00,PayPal
+SO-1372,20 Nov 2026,Hot Chocolate,Drinks,London,1,£5.50,5.50,Card
+SO-1373,2026-11-20,Ceramic Mug,Kitchen,Watford,1,12.00,12.00,Cash
+SO-1373,2026-11-20,Ceramic Mug,Kitchen,Watford,1,12.00,12.00,Cash
+SO-1374,20 Nov 2026,Hot Chocolate,Drinks,Online,3,5.50,16.50,Cash
+SO-1375,2026-11-21,Notebook,Gifts,Watford,1,8.00,£8.00,PayPal
+SO-1376,22 Nov 2026,Loose Tea,Drinks, London ,2,6.00,£12.00,PayPal
+SO-1377,2026-11-23,Water Bottle,Kitchen,Online,1,15.00,£15.00,Card
+SO-1378,25/11/2026,Tea  Towel,Kitchen,online,2,7.50,£15.00,PayPal
+SO-1379,26/11/2026,water bottle,Kitchen,London,4,15.00,£60.00,Card
+SO-1379,26/11/2026,water bottle,Kitchen,London,4,15.00,£60.00,Card
+SO-1380,27/11/2026,Notebook,Gifts,London,3,8.00,£24.00,Card
+SO-1381,2026-11-28,Hot Chocolate,Drinks,London,4,5.50,22.00,PayPal
+SO-1382,29/11/2026,Gift Card,Gifts,Online,1,3.00,£3.00,PayPal
+SO-1383,30 Nov 2026,Water Bottle,Kitchen,Online,1,15.00,15.00,n/a
+SO-1384,2026-11-30,Scented Candle,Gifts,Watford,1,14.00,14.00,Card
