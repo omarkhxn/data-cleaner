@@ -24,11 +24,22 @@ elif st.session_state.get("example"):
 else:
     st.stop()
 
+# every new file starts with nothing answered: a choice made for the last file must not be carried over
+if st.session_state.get("seen") != (mark := hash((name, data))):
+    st.session_state.seen, st.session_state.turn = mark, st.session_state.get("turn", 0) + 1
+
+
+def K(key: str) -> str:
+    return key if st.session_state.turn == 1 else f"{key} #{st.session_state.turn}"
+
+
 try:
     sheets = cleaner.sheet_names(data, name)
-    sheet = st.selectbox("Which sheet?", sheets) if len(sheets) > 1 else None
+    sheet = st.selectbox("Which sheet?", sheets, index=None, placeholder="Choose a sheet", key=K("sheet")) if len(sheets) > 1 else None
+    if len(sheets) > 1 and sheet is None:
+        st.stop()
     raw = cleaner.read_file(data, name, sheet)
-    keep = st.checkbox("Keep rows that are exact copies", help="Tick this if the same line can really happen twice.")
+    keep = st.checkbox("Keep rows that are exact copies", key=K("keep"), help="Tick this if the same line can really happen twice.")
     res = cleaner.clean(raw, drop_copies=not keep)
 except ValueError as e:
     st.error(str(e))
@@ -51,8 +62,8 @@ else:
 st.subheader("Ask about your file")
 for col, e in zip(st.columns(2) + st.columns(2), cleaner.EXAMPLES):
     if col.button(e, width="stretch"):
-        st.session_state.q = e
-q = st.text_input("Your question", key="q", placeholder="What changed in " + str(res.clean.columns[0]) + "?", label_visibility="collapsed")
+        st.session_state[K("q")] = e
+q = st.text_input("Your question", key=K("q"), placeholder="What changed in " + str(res.clean.columns[0]) + "?", label_visibility="collapsed")
 if q:
     st.info(cleaner.ask(res, q).replace("$", "\\$"))
 
