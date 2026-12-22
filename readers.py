@@ -120,11 +120,11 @@ def _cell_signs(data: bytes, sheet: str | None, first_row: int) -> dict[int, set
     for row in ws.iter_rows(min_row=first_row, max_row=first_row + 2000):
         for c in row:
             if isinstance(c.value, (int, float)) and not isinstance(c.value, bool):
-                m = re.search(r"[£€]|\$(?!-)|\[\$([£$€])", c.number_format or "")
+                m = re.search(r"[£€]|\$(?!-)|\[\$([^\]-]+)", c.number_format or "")
                 if "%" in (c.number_format or ""):
                     out.setdefault(c.column - 1, set()).add("%")
                 elif m:
-                    out.setdefault(c.column - 1, set()).add(m[1] or m[0])
+                    out.setdefault(c.column - 1, set()).add(HEAD_SIGNS.get((m[1] or m[0]).strip().lower(), (m[1] or m[0]).strip()))
     return out
 
 
@@ -195,6 +195,14 @@ def _json(text: str) -> pd.DataFrame:
     return df
 
 
+def split_names(df: pd.DataFrame) -> pd.DataFrame:
+    """InvoiceNumber and order_id, as other programs write them, become Invoice Number and order id."""
+    out = df.copy()
+    out.columns = [re.sub(r"(?<=[a-z]{3})(?=[A-Z][a-z])|(?<=\w)_(?=\w)", " ", h) if isinstance(h, str) else h for h in df.columns]
+    out.attrs = dict(df.attrs)
+    return out
+
+
 def tidy_headings(df: pd.DataFrame) -> pd.DataFrame:
     """No blank headings and no two the same."""
     heads: list[str] = []
@@ -254,7 +262,7 @@ SIGNS = {"£": "£", "$": "$", "€": "€", "gbp": "£", "usd": "$", "eur": "�
 CODES = re.compile(r"\b(phone|mobile|tel|telephone|card (no|num|number)|sort ?code|code|postcode|ref|reference|section|version|clause|account|iban)\b", re.I)
 MONEYISH = re.compile(r"sale|total|amount|balance|paid|fee|taking|value|cost|price|spend|income|revenue|charge|£|\$|€", re.I)
 ID_NAME = re.compile(r"\b(invoice|order|booking|receipt|transaction|ticket|job|case|customer|client|patient|member|account|employee|staff|delivery|appointment|basket|ref|reference|id|"
-                     r"no|number|sku|code)\b(?!.*(value|total|amount|count|size|date|quantity|qty|per))", re.I)
+                     r"no|number|sku|code)\b(?!.*(value|total|amount|count|size|date|quantity|qty|per|price|cost|pay|paid|balance|fee|charge|rent|wage|salary|sales|spend|budget|hours|deposit|£))", re.I)
 
 
 def code_name(name: str) -> bool:
@@ -447,7 +455,7 @@ def total_rows(df: pd.DataFrame) -> tuple[list[int], list[int]]:
             (sure if adds_up(i, 1) else maybe).append(i)
         elif re.search(r"\b(sub)?totals?\b", said, re.I) and re.match(r"(sub)?totals?\b|.*\b(sub)?totals?:?$", said, re.I):
             (sure if adds_up(i) else maybe).append(i)
-        elif re.match(r"(average|avg|mean|min|minimum|max|maximum|highest|lowest|count|number of|median)\b", said, re.I) and len(full) >= 2:
+        elif re.fullmatch(r"(average|avg|mean|minimum|maximum|highest|lowest|count|number of|median)( .*)?|(min|max):?", said, re.I) and len(full) >= 2:
             body = [j for j in range(i) if j not in sure]
             for c in full:
                 x = [nums[j][c] for j in body if nums[j][c] is not None]
@@ -456,9 +464,45 @@ def total_rows(df: pd.DataFrame) -> tuple[list[int], list[int]]:
                     break
         elif i == len(rows) - 1 and re.search(r"\b(balance|due|owed|owing|outstanding|sum|overall|net|gross)\b", said, re.I) and adds_up(i):
             sure.append(i)
+        elif len(full) == sum(nums[i][c] is not None for c in full) and 2 <= i < len(rows) - 1 and adds_up(i, 2 if len(cols) > 2 else 3) and \
+                all(any(nums[j][c] is None and not _empty(rows[j][c]) for c in cols) for j in range(i) if j not in sure and any(not _empty(v) for v in rows[j])):
+            sure.append(i)                                   # a line with only a number on it, in a table where every other line says what it is
         elif not words and i == len(rows) - 1 and i >= 2 and any(nums[j][c] is None and not _empty(rows[j][c]) for j in range(i) for c in cols) and adds_up(i):
             sure.append(i)
     return sure, maybe
+
+
+def below(df: pd.DataFrame) -> list[int]:
+    """Places of a small summary written under the table, after a blank line. It repeats the data, so it is not more data."""
+    rows = [list(t) for t in df.itertuples(index=False, name=None)]
+    blocks: list[list[int]] = [[]]
+    for i, r in enumerate(rows):
+        if all(_empty(v) for v in r):
+            blocks.append([])
+        else:
+            blocks[-1].append(i)
+    blocks = [b for b in blocks if b]
+    if len(blocks) < 2:
+        return []
+    main = max(blocks, key=len)
+
+    def kind(v):
+        return "" if _empty(v) else "n" if number(v)[0] is not None else "d" if read_dates([v]).values[0] is not None else "w"
+    usual = []
+    for c in range(len(df.columns)):
+        k = [kind(rows[i][c]) for i in main]
+        usual.append(next((x for x in "ndw" if k.count(x) >= .8 * len(k)), None))
+    out = []
+    for b in blocks[blocks.index(main) + 1:]:
+        if len(b) >= len(main) or all(any(isinstance(v, str) and TOTAL_WORD.fullmatch(v.strip()) for v in rows[i]) for i in b):
+            continue
+        ks = [[kind(rows[i][c]) for i in b] for c in range(len(df.columns))]
+        if any(u and all(x == "" for x in k) or u in ("n", "d") and any(x == "w" for x in k) for u, k in zip(usual, ks)):
+            out += b
+    return out
+
+
+BELOW = "is a separate little table under the main one, so it is not counted."
 
 
 def end_notes(df: pd.DataFrame) -> list[int]:
