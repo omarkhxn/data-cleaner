@@ -228,3 +228,16 @@ def test_a_list_of_names_is_not_an_id_column():
     lines = "".join(f"Donor {chr(65 + i)},12\n" for i in range(20)) + "Donor C,12\n"
     r = c.clean(c.read_file(("Donor,Amount\n" + lines).encode(), "x.csv"))
     assert len(r.clean) == 20 and any("no ID column" in x["what"] for x in r.checks)
+
+
+def test_the_quality_report_adds_up():
+    res = c.clean(c.read_file((HERE / "examples/shop_sales_messy.csv").read_bytes(), "x.csv"))
+    q = {k: (b, a) for k, b, a in c.quality(res)}
+    assert q["Rows that were exact copies"] == (12, 0) and q["Empty rows"] == (3, 0) and q["Missing values"] == (27, 25)
+    assert res.rows_before - 12 - 3 == len(res.clean) and int(res.clean.isna().sum().sum()) == 25
+    page = c.report(res, "<b>May</b>").decode()
+    assert "788 fixes made and 15 rows removed. 1 thing needs a person to look at." in page and "<b>May" not in page and "25 missing values" in page
+    kept = c.clean(c.read_file((HERE / "examples/shop_sales_messy.csv").read_bytes(), "x.csv"), drop_copies=False)
+    assert dict((k, (b, a)) for k, b, a in c.quality(kept))["Rows that were exact copies"] == (12, 12)
+    tidy = c.clean(c.read_file(b"A,B\nx,1\ny,2\n", "x.csv"))
+    assert all(b == a == 0 for _, b, a in c.quality(tidy)) and "Before and after" not in c.report(tidy).decode()
