@@ -30,7 +30,8 @@ if st.session_state.get("seen") != (mark := hash((name, data))):
 
 
 def K(key: str) -> str:
-    return key if st.session_state.turn == 1 else f"{key} #{st.session_state.turn}"
+    tab = (globals().get("sheet") or "")                    # another sheet of the same workbook starts fresh too
+    return key + (f" #{st.session_state.turn}" if st.session_state.turn > 1 else "") + (f" [{tab}]" if tab else "")
 
 
 try:
@@ -50,14 +51,14 @@ except Exception:
 
 a, b, c = st.columns(3)
 a.metric("Rows", f"{len(res.clean):,}", f"{len(res.clean) - res.rows_before:,} from {res.rows_before:,}" if len(res.clean) != res.rows_before else None, delta_color="off")
-b.metric("Fixes made", f"{len(res.changes):,}")
+b.metric("Fixes made", f"{cleaner.fixes(res):,}")
 c.metric("Things to check", f"{len(res.checks):,}")
 
 if not res.changes:
     st.success("This file was already clean. Nothing needed changing.")
 else:
-    st.dataframe(pd.DataFrame(sorted(res.summary().items(), key=lambda x: -x[1]), columns=["What was fixed", "How many"]),
-                 hide_index=True, width="stretch")
+    st.write(cleaner.headline(res))
+    st.dataframe(pd.DataFrame([q for q in cleaner.quality(res) if q[1] or q[2]], columns=["Problem", "Before", "After"]), hide_index=True, width="stretch")
 
 st.subheader("Ask about your file")
 for col, e in zip(st.columns(2) + st.columns(2), cleaner.EXAMPLES):
@@ -90,4 +91,6 @@ stem = Path(name).stem
 x, y = st.columns(2)
 x.download_button("Download clean Excel file", cleaner.to_excel(res), f"{stem}_clean.xlsx", type="primary", width="stretch")
 y.download_button("Download clean CSV", cleaner.to_csv(res), f"{stem}_clean.csv", width="stretch")
+st.download_button("Download the one page quality report", cleaner.report(res, f"Data quality report: {stem.replace('_', ' ')}"), f"{stem}_quality_report.html", "text/html", width="stretch")
+st.caption("The report is for a manager: what was wrong, what was fixed and what still needs a person.")
 st.caption("Made by Omar Khan with AI (Claude). Your file stays on your own computer.")

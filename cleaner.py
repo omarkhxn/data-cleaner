@@ -11,6 +11,7 @@ Anything it is not sure about is left alone and put on the "please check" list f
 """
 from __future__ import annotations
 
+import html
 import io
 import re
 from collections import Counter
@@ -32,6 +33,7 @@ class Result:
     changes: list[dict] = field(default_factory=list)   # one line per cell or row changed
     checks: list[dict] = field(default_factory=list)    # things for a person to look at
     rows_before: int = 0
+    missing_before: int = 0
 
     def summary(self) -> dict[str, int]:
         return dict(Counter(c["what"] for c in self.changes))
@@ -130,10 +132,8 @@ def clean(raw: pd.DataFrame, drop_copies: bool = True) -> Result:
             _dates(df, col, have, found, changed, check)
         else:
             _spellings(df, col, have, changed, check)
-        gone = df.index[df[col].isna()]
-        if len(gone):
-            check(col, f"{len(gone)} missing value{'s' if len(gone) > 1 else ''}. Left empty, never made up.", gone)
 
+    missing = int(df.isna().sum().sum())
     # 6: exact copies, after cleaning so " Tea" and "tea" copies are seen
     if drop_copies:
         copies = df.index[df.duplicated(keep="first")]
@@ -146,6 +146,11 @@ def clean(raw: pd.DataFrame, drop_copies: bool = True) -> Result:
         df = df.drop(index=copies)
         if len(copies) and (len(df) < 2 or not any(_has_ids(df, c) for c in df.columns)):
             check("(whole row)", f"{len(copies)} exact copies were removed, but this file has no ID column. If the same line can really happen twice, tick 'Keep rows that are exact copies'.", list(copies))
+    res.missing_before = missing
+    for col in df.columns:
+        gone = df.index[df[col].isna()]
+        if len(gone):
+            check(col, f"{len(gone)} missing value{'s' if len(gone) > 1 else ''}. Left empty, never made up.", gone)
     if notes := end_notes(df):
         check("(whole row)", "This looks like a note under the table, not data. Delete it if so.", [df.index[i] for i in sorted(notes)])
     sums, unsure = total_rows(df)
@@ -309,6 +314,57 @@ def ask(res: Result, question: str) -> str:
         n = Counter(c["what"] for c in changes)
         return f"Fixes{where}: " + ", ".join(f"{k} ({v})" for k, v in n.most_common()) + "." if n else f"Nothing needed changing{where}."
     return sorry
+
+
+# ---------------------------------------------------------------- the quality report
+
+def quality(res: Result) -> list[tuple[str, int, int]]:
+    """(problem, how many before, how many after). Counted from the list of changes and the clean file, nothing estimated."""
+    n = res.summary()
+    left = int(res.clean.duplicated().sum()) if len(res.clean) else 0
+    return [("Rows that were exact copies", n.get("duplicate row removed", 0) + left, left),
+            ("Empty rows", n.get("empty row removed", 0), 0),
+            ("Dates written a different way", n.get("date written the same way", 0), 0),
+            ("Numbers stored as text", n.get("turned into a number", 0), 0),
+            ("Spellings that didn't match", n.get("spelling made to match", 0), 0),
+            ("Extra spaces", n.get("extra spaces removed", 0), 0),
+            ("Words like n/a used for missing", n.get("marked as missing", 0), 0),
+            ("Missing values", res.missing_before, int(res.clean.isna().sum().sum()))]
+
+
+def fixes(res: Result) -> int:
+    """Cells put right. Rows taken out are counted on their own."""
+    return sum(v for k, v in res.summary().items() if k not in ("duplicate row removed", "empty row removed"))
+
+
+def headline(res: Result) -> str:
+    """The two sentences a manager reads."""
+    cells = fixes(res)
+    rows = len(res.changes) - cells
+    n = len(res.checks)
+    if not res.changes and not n:
+        return "This file was already clean. Nothing was changed and nothing needs checking."
+    return (f"{cells:,} fix{'es' if cells != 1 else ''} made and {rows:,} row{'s' if rows != 1 else ''} removed. "
+            f"{n:,} thing{'s need' if n != 1 else ' needs'} a person to look at." if n else f"{cells:,} fix{'es' if cells != 1 else ''} made and {rows:,} row{'s' if rows != 1 else ''} removed. Nothing is left to check.")
+
+
+def report(res: Result, title: str = "Data quality report", today: date | None = None) -> bytes:
+    """One page for someone who will never open the spreadsheet. Opens in any browser and prints to PDF."""
+    e = html.escape
+    made = (today or date.today()).strftime("%d %B %Y").lstrip("0")
+    rows = "".join(f"<tr><td>{e(k)}</td><td>{b:,}</td><td>{a:,}</td></tr>" for k, b, a in quality(res) if b or a)
+    checks = "".join(f"<li><b>{e(str(c['column']))}</b>: {e(c['what'])}{' Rows ' + e(c['rows'].replace(' ...', ' and more')) + '.' if c['rows'] else ''}</li>" for c in res.checks[:12])
+    more = f"<p>And {len(res.checks) - 12} more, listed in the Excel file.</p>" if len(res.checks) > 12 else ""
+    cols = "".join(f"<tr><td>{e(r['Column'])}</td><td>{e(r['Kind'])}</td><td>{e(r['Filled in'])}</td></tr>" for _, r in columns(res).iterrows())
+    css = ("body{font:14px/1.5 system-ui,sans-serif;color:#1c2430;max-width:720px;margin:32px auto;padding:0 20px}h1{font-size:26px;margin:0}h2{font-size:16px;margin:24px 0 6px}"
+           ".d{color:#5b6675;margin:2px 0 14px}.big{font-size:17px}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:5px 8px;border-bottom:1px solid #e3e8ee}"
+           "td:not(:first-child),th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}ul{padding-left:18px}@media print{body{margin:0 auto}}")
+    return (f"<!doctype html><html lang='en'><meta charset='utf-8'><title>{e(title)}</title><style>{css}</style><h1>{e(title)}</h1>"
+            f"<p class='d'>{res.rows_before:,} rows before, {len(res.clean):,} rows after. Made {made}.</p><p class='big'>{e(headline(res))}</p>"
+            + (f"<h2>Before and after</h2><table><tr><th>Problem</th><th>Before</th><th>After</th></tr>{rows}</table>" if rows else "")
+            + (f"<h2>What needs a person</h2><ul>{checks}</ul>{more}" if checks else "")
+            + f"<h2>How full each column is</h2><table><tr><th>Column</th><th>Kind</th><th>Filled in</th></tr>{cols}</table>"
+            "<p class='d'>Missing values are left empty. Nothing was guessed or made up.</p></html>").encode()
 
 
 # ---------------------------------------------------------------- saving

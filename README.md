@@ -16,6 +16,8 @@ Cleaning takes up a lot of a data analyst's time. This does the first pass and s
 - Turns `£1,200.50` into a real number
 - Writes every date the same way
 - Lists anything it isn't sure about, for a person to check
+- Makes a one page data quality report for a manager: what was wrong, what was fixed, what still needs a person
+- **SQL:** the same checks written in SQL, in `sql/checks.sql`
 
 It never fills in a missing value and never guesses. You can also ask it questions, like "How many duplicates were there?"
 
