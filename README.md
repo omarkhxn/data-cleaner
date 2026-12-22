@@ -20,7 +20,7 @@ Cleaning takes up a lot of a data analyst's time. This does the first pass and s
 It never fills in a missing value and never guesses. You can also ask it questions, like "How many duplicates were there?"
 
 ## How I know it works
-The test starts with a clean file, makes it messy on purpose, and checks the tool gives back exactly the clean one. More tests feed it awkward files: mixed dates, US dates, phone numbers, formulas, odd symbols.
+The test starts with a clean file, makes it messy on purpose, and checks the tool gives back the clean one. The only gaps are values the mess wiped out, which it points out and leaves empty. More tests feed it awkward files: mixed dates, US dates, phone numbers, formulas, odd symbols.
 
 ## What it can't do
 It can't tell if a value is wrong when it looks right. If someone typed 50 and meant 500, a person has to spot that.
